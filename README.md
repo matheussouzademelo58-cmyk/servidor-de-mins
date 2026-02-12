@@ -1,0 +1,2 @@
+# servidor-de-mins
+ihgkb
